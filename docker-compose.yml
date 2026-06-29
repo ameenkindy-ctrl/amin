@@ -1,0 +1,35 @@
+version: "3.8"
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: rental_postgres_db
+    restart: always
+    environment:
+      POSTGRES_USER: rental_admin
+      POSTGRES_PASSWORD: SecretRentalPassword123
+      POSTGRES_DB: rental_database
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  app:
+    build: .
+    container_name: rental_app_service
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgres://rental_admin:SecretRentalPassword123@db:5432/rental_database
+      NODE_ENV: production
+    volumes:
+      - uploads:/app/uploads
+    depends_on:
+      - db
+
+volumes:
+  pgdata:
+    driver: local
+  uploads:
+    driver: local

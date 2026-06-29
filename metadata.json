@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Rental Barang",
+  "description": "Sistem manajemen operasional rental barang, inventarisasi stok kuantitas, penjadwalan, invoice, dan transaksi keuangan secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

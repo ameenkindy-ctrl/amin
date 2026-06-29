@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Sistem Rental Barang</string>
+    <string name="title_activity_main">Sistem Rental Barang</string>
+    <string name="package_name">com.sistem.rental</string>
+    <string name="custom_url_scheme">com.sistem.rental</string>
+</resources>
